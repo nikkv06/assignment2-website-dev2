@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sunset Avenue | Tickets</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+    <header class="site-header">
+        <div class="container nav-wrapper">
+            <a href="index.html" class="logo-area">
+                <img src="assets/logo-red.png" alt="Sunset Avenue logo" class="logo-img">
+                <span>Sunset Avenue</span>
+            </a>
+
+            <button class="menu-button" id="menuButton">Menu</button>
+
+            <nav class="main-nav" id="mainNav">
+                <a href="index.html">Home</a>
+                <a href="about.html">About</a>
+                <a href="tickets.html">Tickets</a>
+                <a href="store.html">Store</a>
+                <a href="contact.html">Contact</a>
+            </nav>
+        </div>
+    </header>
+
+    <section class="page-hero tickets-hero">
+        <div class="container">
+            <p class="small-heading">Ireland Tour</p>
+            <h1>Upcoming shows and ticket information.</h1>
+        </div>
+    </section>
+
+    <section class="dark-section section-padding">
+        <div class="container two-column-grid">
+            <div>
+                <h2>Summer Ireland Tour</h2>
+                <p>
+                    Sunset Avenue will perform across Ireland with a short summer tour.
+                </p>
+                <button class="button light-button" data-popup="ticketPopup">Ticket Info</button>
+            </div>
+
+            <div class="image-card">
+                <img src="assets/ireland-tour.png" alt="Ireland tour poster">
+            </div>
+        </div>
+    </section>
+
+    <section class="section-padding">
+        <div class="container">
+            <p class="small-heading">Sunset Avenue</p>
+            <h2>Lives</h2>
+
+            <div class="event-list">
+
+                <div class="event-row">
+                    <div class="date-box"><strong>14</strong><span>June</span></div>
+                    <div>
+                        <h3>Dublin - The Grand Social</h3>
+                        <p>Doors open at 7:00 PM. General admission from €25.</p>
+                    </div>
+                    <button class="button" data-popup="ticketPopup">Buy Ticket</button>
+                </div>
+
+                <div class="event-row">
+                    <div class="date-box"><strong>15</strong><span>June</span></div>
+                    <div>
+                        <h3>Limerick - Dolan's</h3>
+                        <p>Doors open at 7:30 PM. General admission from €22.</p>
+                    </div>
+                    <button class="button" data-popup="ticketPopup">Buy Ticket</button>
+                </div>
+
+                <div class="event-row">
+                    <div class="date-box"><strong>16</strong><span>June</span></div>
+                    <div>
+                        <h3>Cork - Cyprus Avenue</h3>
+                        <p>Doors open at 8:00 PM. General admission from €24.</p>
+                    </div>
+                    <button class="button" data-popup="ticketPopup">Buy Ticket</button>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <div class="popup" id="ticketPopup">
+        <div class="popup-box">
+            <button class="close-popup">×</button>
+            <h2>Ticket Demo</h2>
+            <p>This is a prototype pop-up. In a real website, this would connect to a ticket checkout page.</p>
+        </div>
+    </div>
+
+    <footer class="site-footer">
+        <div class="container footer-grid">
+            <div><h3>Sunset Avenue</h3><p>© 2026 Sunset Avenue.</p></div>
+            <div><h4>Band</h4><a href="about.html">About</a><a href="about.html#gallery">Gallery</a></div>
+            <div><h4>Events</h4><a href="tickets.html">Upcoming concerts</a><a href="tickets.html">Tour dates</a></div>
+            <div><h4>Media</h4><a href="store.html">Merch</a><a href="store.html">Vinyls</a></div>
+            <div><h4>Contact</h4><a href="contact.html">Email</a><a href="#">Instagram</a><a href="#">TikTok</a></div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

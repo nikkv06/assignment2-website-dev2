@@ -1,0 +1,182 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sunset Avenue | Home</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+    <!-- Header / Navigation -->
+    <header class="site-header">
+        <div class="container nav-wrapper">
+
+            <a href="index.html" class="logo-area">
+                <img src="assets/logo-red.png" alt="Sunset Avenue logo" class="logo-img">
+                <span>Sunset Avenue</span>
+            </a>
+
+            <button class="menu-button" id="menuButton">Menu</button>
+
+            <nav class="main-nav" id="mainNav">
+                <a href="index.html">Home</a>
+                <a href="about.html">About</a>
+                <a href="tickets.html">Tickets</a>
+                <a href="store.html">Store</a>
+                <a href="contact.html">Contact</a>
+            </nav>
+
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero-section">
+        <div class="container hero-content">
+
+            <div class="hero-text">
+                <p class="small-heading">Dublin Indie Sound</p>
+                <h1>Firts Album </h1>
+                <p>
+                    The new album is out on all of our platforms, so check it out now!
+                </p>
+
+                <div class="button-row">
+                    <a href="tickets.html" class="button">Get Tickets</a>
+                    <button class="button outline-button" data-popup="listenPopup">Listen Now</button>
+                </div>
+            </div>
+
+            <div class="hero-image">
+                <img src="assets/firts-album-poster.png" alt="Sunset Avenue band photo">
+            </div>
+
+        </div>
+    </section>
+
+    <!-- Releases Section -->
+    <section class="section-padding">
+        <div class="container">
+
+            <p class="small-heading">Sunset Avenue</p>
+            <h2>New Releases</h2>
+
+            <div class="three-column-grid">
+                <article class="card">
+                    <img src="assets/single1.jpg" alt="Single poster1">
+                    <p><button class="button outline-button" data-popup="listenPopup">Listen Now</button></p>
+                </article>
+
+                <article class="card">
+                    <img src="assets/single2.jpg" alt="Single poster2">
+                    <p><button class="button outline-button" data-popup="listenPopup">Listen Now</button></p>
+                </article>
+
+                <article class="card">
+                    <img src="assets/single3.jpg" alt="Single poster3">
+                    <p><button class="button outline-button" data-popup="listenPopup">Listen Now</button></p>
+                </article>
+            </div>
+            
+        </div>
+    </section>
+
+    <!-- Tickets for Live Shows -->
+    <section class="dark-section section-padding">
+        <div class="container two-column-grid">
+
+            <div>
+                <p class="small-heading light-text">Upcoming shows</p>
+                <h2>Catch us live</h2>
+                <p>
+                    See Sunset Avenue on stage across Ireland. Tickets are available now.
+                </p>
+                <a href="tickets.html" class="button light-button">View Dates</a>
+            </div>
+
+            <div class="image-card">
+                <img src="assets/ireland-tour.png" alt="Ireland tour poster">
+            </div>
+
+        </div>
+    </section>
+
+    <!-- Popup Box -->
+    <div class="popup" id="listenPopup">
+        <div class="popup-box">
+            <button class="close-popup">×</button>
+            <h2>Listen Now</h2>
+            <p>This button would link to Spotify, YouTube or Apple Music.</p>
+        </div> 
+    </div>
+
+    <section class="section-padding">
+        <div class="container two-column-grid">
+
+            <div>
+                <p class="small-heading">Contact Us</p>
+                <h2>Send us a message</h2>
+                <p>
+                    This form uses JavaScript to show a confirmation message.
+                </p>
+            </div>
+
+            <div class="contact-box">
+                <form id="contactForm">
+                    <label for="name">Name</label>
+                    <input type="text" id="name" placeholder="Your name" required>
+
+                    <label for="email">Email</label>
+                    <input type="email" id="email" placeholder="Your email" required>
+
+                    <label for="message">Message</label>
+                    <textarea id="message" placeholder="Write your message" required></textarea>
+
+                    <button type="submit" class="button">Send Message</button>
+                </form>
+
+                <p class="form-message" id="formMessage">Thank you. Your message has been sent.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="site-footer">
+        <div class="container footer-grid">
+
+            <div>
+                <h3>Sunset Avenue</h3>
+                <p>© 2026 Sunset Avenue.</p>
+            </div>
+
+            <div>
+                <h4>Band</h4>
+                <a href="about.html">About</a>
+                <a href="about.html#news">Latest news</a>
+            </div>
+
+            <div>
+                <h4>Events</h4>
+                <a href="tickets.html">Upcoming concerts</a>
+                <a href="tickets.html">Tour dates</a>
+            </div>
+
+            <div>
+                <h4>Media</h4>
+                <a href="about.html#gallery">Gallery</a>
+                <a href="store.html">Vinyls</a>
+            </div>
+
+            <div>
+                <h4>Contact</h4>
+                <a href="contact.html">Email</a>
+                <a href="#">Instagram</a>
+                <a href="#">TikTok</a>
+            </div>
+
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
